@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Gowtham 👋
 
-<!--
-**Gowtham1033/Gowtham1033** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 2nd year ECE student at Thiagarajar College of Engineering
+🌱 Learning to code and building my first projects
+💡 Interested in embedded systems and electronics
+📬 Reach me on [LinkedIn](https://www.linkedin.com/in/igowtham)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Currently Learning
+- C Programming
+- Basics of Web Development
+- Git & GitHub
+
+---
+
+### 📂 Projects
+*Coming soon — working on my first project!*
+
+---
+
+⭐ Thanks for stopping by!
